@@ -1,0 +1,15 @@
+# Ignore environment files that may contain secrets like OPENAI_API_KEY
+.env
+.env.*
+!.env.example
+
+# Also ignore env files inside the server directory
+server/.env
+server/.env.*
+!server/.env.example
+
+
+# Ignore Node dependencies
+node_modules/
+server/node_modules/
+
